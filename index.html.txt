@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的个人主页</title>
+</head>
+<body>
+  <h1>你好，我是 Ptt</h1>
+  <p>一个想法很多的小女子</p >
+  <p>Welcome to my own website~</p >
+  联系我
+</body>
+</html>
